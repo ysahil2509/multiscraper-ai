@@ -1,0 +1,52 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+ai/
+.venv/
+env/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Generated indexes and local runtime artifacts
+documents.pkl
+faiss_index.bin
+*.pkl
+*.bin
+page.png
+chromedriver.exe
+roots.sst
+
+# Large datasets: keep these local or provide download instructions
+dataset/*
+!dataset/.gitkeep
+
+# Training outputs and local model checkpoints
+lora_model/
+lora_model_100/
+checkpoint*/
+
+# Generated evaluation outputs
+results/*
+!results/.gitkeep
+
+# Logs
+*.log
